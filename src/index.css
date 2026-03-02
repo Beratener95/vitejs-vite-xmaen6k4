@@ -1,0 +1,27 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0A0E1A !important;
+  color: #F0F4FF !important;
+  font-family: 'Inter', sans-serif;
+}
+
+input::placeholder {
+  color: #8892A4 !important;
+}
+
+input:focus {
+  border-color: #C9A84C !important;
+  outline: none;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap');
